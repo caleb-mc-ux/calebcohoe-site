@@ -69,12 +69,13 @@ for (const p of merged) {
   g.items.push(p);
 }
 
-// Book reviews, from the December 2024 CV.
+// Book reviews, from the December 2026 CV.
 const reviews = [
+  { year: 2026, books: "Ross D. Inman, <i>Christian Philosophy as a Way of Life: An Invitation to Wonder</i>", venue: "<i>Faith and Philosophy</i> 42.4, 586–589" },
   { year: 2023, books: "Sean Kelsey, <i>Mind and World in Aristotle’s De Anima</i>", venue: "<i>Ancient Philosophy</i> 43.2, 566–570" },
   { year: 2023, books: "Alex G. Long, <i>Death and Immortality in Ancient Philosophy</i>, and Alex G. Long (ed.), <i>Immortality in Ancient Philosophy</i>", venue: "<i>Journal of the History of Philosophy</i> 61.3, 515–518" },
+  { year: 2019, books: "Aristotle, <i>De Anima</i>, translated with introduction and commentary by Christopher Shields", venue: "<i>The Philosophical Quarterly</i> 69.274, 192–193" },
   { year: 2018, books: "Aristotle, <i>De Anima</i>, translated with introduction and notes by C. D. C. Reeve", venue: "<i>Notre Dame Philosophical Reviews</i>, March 2018" },
-  { year: 2018, books: "Aristotle, <i>De Anima</i>, translated with introduction and commentary by Christopher Shields", venue: "<i>The Philosophical Quarterly</i>, February 2018" },
   { year: 2015, books: "Gaven Kerr, <i>Aquinas’s Way to God: The Proof in De Ente et Essentia</i>", venue: "<i>Notre Dame Philosophical Reviews</i>, September 2015" },
   { year: 2014, books: "<i>Alexander of Aphrodisias on the Soul, Part I: Soul as Form of the Body, Parts of the Soul, Nourishment, and Perception</i>, translated by Victor Caston", venue: "<i>Journal of the History of Philosophy</i> 52.1, 163–164" },
   { year: 2013, books: "Thomas Kjeller Johansen, <i>The Powers of Aristotle’s Soul</i>", venue: "<i>Notre Dame Philosophical Reviews</i>, May 2013" },
