@@ -1,0 +1,31 @@
+name: Import files from ccohoe.com (one time)
+
+# Run this once, from the Actions tab, while the old site is still online.
+# It copies the CV, teaching PDFs, portrait and workshop photos into the
+# repository, then rebuilds the site. Running it again overwrites them.
+on: workflow_dispatch
+
+permissions:
+  contents: write
+  actions: write             # to start the build afterwards
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - run: npm run import:assets
+      - name: Save the files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/wp-content src/assets/img
+          git commit -m "Import files from ccohoe.com" || echo "Nothing new to import"
+          git push
+      - name: Rebuild the site
+        run: gh workflow run deploy.yml
+        env:
+          GH_TOKEN: ${{ github.token }}
