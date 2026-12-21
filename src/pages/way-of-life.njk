@@ -4,8 +4,27 @@ permalink: /way-of-life/
 title: Philosophy as a way of life
 kicker: Teaching resources
 heading: Philosophy as a way of life
-lede: "For many ancient and medieval thinkers, philosophy was a guide to the good life, practised through exercises as well as argument. I am gathering the exercises I use in teaching ancient and medieval philosophy here, for other instructors to use and adapt."
+lede: "For many ancient and medieval thinkers, philosophy was a guide to the good life, practiced through exercises as well as argument. This page gathers my work on philosophy as a way of life. The exercises I use in teaching are shared for other instructors to use and adapt."
+exercises:
+  - slug: buddhist-mindfulness-and-detachment
+    kicker: Buddhist ethics
+    title: Mindfulness and Detachment
+    texts: "<i>Greater Discourse on the Foundations of Mindfulness</i> (Mahāsatipaṭṭhāna Sutta), sections 2–13"
+    desc: "Students reflect either on their body or on two feelings from their day: they read the relevant sections of the discourse, look at their judgments from the outside (“Yes, this is true about this body, but…”), and ask whether detachment changes how they value and identify with what they observed."
+    format: "One option, with the other for extra credit · reflection of 200–400 words"
+  - slug: pascal-diversion
+    kicker: Blaise Pascal
+    title: Diversion
+    texts: "Pascal, <i>Pensées</i> S165, S166, S168, S181"
+    desc: "Two parts: five minutes alone in a room with no phone and no planning, and a pastime chosen for the coming week, examined before and after. Students then ask whether Pascal is right that our amusements distract us from our condition rather than making us happy."
+    format: "About a week · two reflections of 200–400 words"
 writing:
+  - year: "Forthcoming"
+    title: "Philosophy as a Way of Life in Early Christianity"
+    meta: "In <i>The Handbook of Philosophy as a Way of Life</i>, ed. Marta Faustino. Oxford University Press"
+  - year: "Forthcoming"
+    title: "Does Augustine Give Up Wisdom for Faith? The Relationship Between Philosophical and Religious Ways of Life"
+    meta: "In <i>Philosophy as a Way of Life: New Research Directions</i>, ed. Matthew Sharpe. Brill"
   - year: "2021"
     title: "What is Philosophy as a Way of Life? Why Philosophy as a Way of Life?"
     meta: "With Stephen R. Grimm. <i>European Journal of Philosophy</i> 29.1"
@@ -19,12 +38,6 @@ writing:
   - year: "2020"
     title: "What Does the Happy Life Require? Augustine on What the Summum Bonum Includes"
     meta: "<i>Oxford Studies in Medieval Philosophy</i> 8"
-  - year: "Forthcoming"
-    title: "Philosophy as a Way of Life in Early Christianity"
-    meta: "In <i>The Handbook of Philosophy as a Way of Life</i>, ed. Marta Faustino. Oxford University Press"
-  - year: "Forthcoming"
-    title: "Does Augustine Give Up Wisdom for Faith? The Relationship Between Philosophical and Religious Ways of Life"
-    meta: "In <i>Philosophy as a Way of Life: New Research Directions</i>, ed. Matthew Sharpe. Brill"
 ---
 <div class="wrap">
 <section class="section">
@@ -34,7 +47,20 @@ writing:
 
 <section class="section" id="exercises" aria-labelledby="ex-h">
   <h2 id="ex-h">Exercises</h2>
-  <p style="margin:14px 0 0;max-width:780px">The exercises will be posted here.</p>
+  <p style="margin:14px 0 0;max-width:780px">Most of the exercises, assignments and semester projects I use are in the <a class="more-link" href="{{ site.links.endoxaTeaching }}">teaching section of endoxa</a>, with editable Word files and PDFs: exercises on Plato, a three-part Aristotle sequence on happiness, virtue and friendship, Epicurus, Seneca, and Aristotle and Plotinus on contemplation, along with assignments, two semester-long virtue projects and a full syllabus. Two exercises that reach beyond ancient and medieval philosophy are here.</p>
+  <div class="cards">
+    {%- for x in exercises %}
+    <article class="card ex-card" id="{{ x.slug }}">
+      <p class="kicker">{{ x.kicker }}</p>
+      <h3>{{ x.title }}</h3>
+      <p class="ex-texts">{{ x.texts | safe }}</p>
+      <p>{{ x.desc }}</p>
+      <p class="ex-format">{{ x.format }}</p>
+      <p class="dl"><a href="/assets/files/way-of-life/{{ x.slug }}.docx" download>Word</a><a href="/assets/files/way-of-life/{{ x.slug }}.pdf">PDF</a></p>
+    </article>
+    {%- endfor %}
+  </div>
+  <p class="license-note">These exercises and the other teaching materials on this site are licensed <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>: you may copy and adapt them for non-commercial use, with credit.</p>
 </section>
 
 <section class="section" aria-labelledby="w-h">

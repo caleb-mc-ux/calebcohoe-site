@@ -51,16 +51,20 @@ description: "Caleb Cohoe's research on Aristotle, Augustine, philosophy as a wa
   </div>
 
   <div data-block>
-    <h3 class="sub-h">Articles</h3>
+    <h3 class="sub-h">Articles and book chapters</h3>
     <div class="pub-list">
-      {%- for g in pubs.groups %}
+      {%- for g in pubs.byYear %}
       <div class="year-group" data-block>
-        <span class="y">{{ g.year }}</span>
+        <span class="y{% if g.year | string | length > 4 %} word{% endif %}">{{ g.year }}</span>
         <div class="items">
           {%- for p in g.items %}
           <div class="pub" data-tags="{{ p.tags | join(' ') }}">
             <span class="pub-title">{{ p.title }}</span>
+            {%- if p.kind == "chapter" %}
+            <span class="pub-meta">Chapter in <i>{{ p.volume }}</i>, {{ p.detail }}</span>
+            {%- else %}
             <span class="pub-meta">{{ p.pre }} <i>{{ p.journal }}</i> {{ p.vol }}</span>
+            {%- endif %}
             <span class="pub-tags">{% for t in p.tags %}{{ pubs.TOPICS[t] }}{% if not loop.last %} · {% endif %}{% endfor %}</span>
           </div>
           {%- endfor %}
@@ -69,23 +73,26 @@ description: "Caleb Cohoe's research on Aristotle, Augustine, philosophy as a wa
       {%- endfor %}
     </div>
   </div>
-
-  <div data-block>
-    <h3 class="sub-h">Book chapters</h3>
-    <div class="pub-list">
-      {%- for c in pubs.chapters %}
-      <div class="pub-row" data-tags="{{ c.tags | join(' ') }}">
-        <span class="y word">{{ c.year }}</span>
-        <div>
-          <span class="pub-title">{{ c.title }}</span>
-          <span class="pub-meta">In <i>{{ c.volume }}</i>, {{ c.detail }}</span>
-          <span class="pub-tags">{% for t in c.tags %}{{ pubs.TOPICS[t] }}{% if not loop.last %} · {% endif %}{% endfor %}</span>
-        </div>
-      </div>
-      {%- endfor %}
-    </div>
-  </div>
   <p class="no-match" hidden>No publications under this topic yet.</p>
+</section>
+
+<section class="section" id="reviews" aria-labelledby="reviews-h">
+  <h2 id="reviews-h">Book reviews</h2>
+  <div class="pub-list">
+    {%- for g in pubs.reviewsByYear %}
+    <div class="year-group">
+      <span class="y">{{ g.year }}</span>
+      <div class="items">
+        {%- for r in g.items %}
+        <div class="pub">
+          <span class="pub-title">Review of {{ r.books | safe }}</span>
+          <span class="pub-meta">{{ r.venue | safe }}</span>
+        </div>
+        {%- endfor %}
+      </div>
+    </div>
+    {%- endfor %}
+  </div>
 </section>
 
 </div>

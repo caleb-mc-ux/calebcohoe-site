@@ -121,6 +121,7 @@ h3 { font-size: 26px; line-height: 1.15; }
 .chip span { opacity: .7; }
 .year-group { display: flex; flex-wrap: wrap; gap: 0 32px; border-top: 1px solid var(--rule); }
 .year-group .y { flex: 0 0 96px; padding-top: 16px; font-family: var(--display); font-size: 28px; line-height: 1.1; color: var(--clay-text); }
+.year-group .y.word { font-size: 18px; padding-top: 20px; }
 .year-group .items { flex: 1 1 520px; min-width: 0; }
 .year-group .pub { display: flex; flex-direction: column; gap: 3px; padding: 16px 0; }
 .year-group .pub + .pub { border-top: 1px dotted #D3C9BC; }
@@ -179,3 +180,13 @@ h3 { font-size: 26px; line-height: 1.15; }
   .year-group .y { padding-top: 14px; }
 }
 @media print { .band nav, .meander, .site-footer, .filters, .actions { display: none !important; } body { background: #fff; } }
+
+/* Way of life exercises and license notes */
+.ex-card { display: flex; flex-direction: column; }
+.card .ex-texts { font-size: 14px; font-style: italic; color: var(--clay-text); }
+.card .ex-format { font-size: 13.5px; color: var(--muted); }
+.card .dl { display: flex; flex-wrap: wrap; gap: 8px; margin: auto 0 0; padding-top: 8px; }
+.dl a { display: inline-flex; align-items: center; min-height: 36px; padding: 4px 16px; border: 1px solid #BFB5A8; border-radius: 999px; font-size: 14px; font-weight: 600; text-decoration: none; color: var(--ink); }
+.dl a:hover { background: var(--ink); border-color: var(--ink); color: #fff; }
+.license-note { margin: 24px 0 0; max-width: 780px; font-size: 14px; color: var(--muted); }
+.license-note a { color: var(--clay-text); }

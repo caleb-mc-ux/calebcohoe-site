@@ -55,6 +55,38 @@ for (const a of articles) {
   g.items.push(a);
 }
 
+// Articles and chapters together, by year, forthcoming work first.
+const merged = [
+  ...articles.map((a) => ({ ...a, kind: "article" })),
+  ...chapters.map((c) => ({ ...c, kind: "chapter" })),
+];
+const yearKey = (y) => (y === "Forthcoming" ? 9999 : Number(y));
+merged.sort((x, y) => yearKey(y.year) - yearKey(x.year));
+const byYear = [];
+for (const p of merged) {
+  let g = byYear[byYear.length - 1];
+  if (!g || String(g.year) !== String(p.year)) byYear.push((g = { year: p.year, items: [] }));
+  g.items.push(p);
+}
+
+// Book reviews, from the December 2024 CV.
+const reviews = [
+  { year: 2023, books: "Sean Kelsey, <i>Mind and World in Aristotle’s De Anima</i>", venue: "<i>Ancient Philosophy</i> 43.2, 566–570" },
+  { year: 2023, books: "Alex G. Long, <i>Death and Immortality in Ancient Philosophy</i>, and Alex G. Long (ed.), <i>Immortality in Ancient Philosophy</i>", venue: "<i>Journal of the History of Philosophy</i> 61.3, 515–518" },
+  { year: 2018, books: "Aristotle, <i>De Anima</i>, translated with introduction and notes by C. D. C. Reeve", venue: "<i>Notre Dame Philosophical Reviews</i>, March 2018" },
+  { year: 2018, books: "Aristotle, <i>De Anima</i>, translated with introduction and commentary by Christopher Shields", venue: "<i>The Philosophical Quarterly</i>, February 2018" },
+  { year: 2015, books: "Gaven Kerr, <i>Aquinas’s Way to God: The Proof in De Ente et Essentia</i>", venue: "<i>Notre Dame Philosophical Reviews</i>, September 2015" },
+  { year: 2014, books: "<i>Alexander of Aphrodisias on the Soul, Part I: Soul as Form of the Body, Parts of the Soul, Nourishment, and Perception</i>, translated by Victor Caston", venue: "<i>Journal of the History of Philosophy</i> 52.1, 163–164" },
+  { year: 2013, books: "Thomas Kjeller Johansen, <i>The Powers of Aristotle’s Soul</i>", venue: "<i>Notre Dame Philosophical Reviews</i>, May 2013" },
+];
+
+const reviewsByYear = [];
+for (const r of reviews) {
+  let g = reviewsByYear[reviewsByYear.length - 1];
+  if (!g || g.year !== r.year) reviewsByYear.push((g = { year: r.year, items: [] }));
+  g.items.push(r);
+}
+
 const count = (t) => articles.filter((a) => a.tags.includes(t)).length + chapters.filter((c) => c.tags.includes(t)).length;
 const topics = [{ key: "all", label: "All", n: articles.length + chapters.length }]
   .concat(Object.entries(TOPICS).map(([key, label]) => ({ key, label, n: count(key) })));
@@ -62,4 +94,4 @@ const topics = [{ key: "all", label: "All", n: articles.length + chapters.length
 // Shown on the home page.
 const selected = [articles[1], articles[4], articles[5], articles[6]];
 
-export default { book, articles, chapters, groups, topics, TOPICS, selected };
+export default { book, articles, chapters, groups, byYear, reviews, reviewsByYear, topics, TOPICS, selected };

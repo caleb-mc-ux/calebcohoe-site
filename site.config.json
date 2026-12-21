@@ -3,7 +3,10 @@
   "url": "https://calebcohoe.com",
   "description": "Caleb Cohoe, Professor of Philosophy at Metropolitan State University of Denver: ancient and medieval philosophy, philosophy of religion, and philosophy as a way of life.",
   "role": "Professor of Philosophy · MSU Denver",
-  "email": { "user": "calebcohoe", "domain": "gmail.com" },
+  "email": {
+    "user": "calebcohoe",
+    "domain": "gmail.com"
+  },
   "cvPdf": "/wp-content/uploads/2024/12/COHOE-CV-DEC24-public.pdf",
   "cvDate": "December 2024",
   "substack": {
@@ -22,6 +25,7 @@
     "philife": "https://philife.nd.edu/",
     "philifeResources": "https://philife.nd.edu/resources/",
     "apaInterview": "https://blog.apaonline.org/2021/10/29/reason-the-life-to-come/",
-    "mellon": "https://mellon.org/"
+    "mellon": "https://mellon.org/",
+    "endoxaTeaching": "https://endoxa.blog/teaching/"
   }
 }
