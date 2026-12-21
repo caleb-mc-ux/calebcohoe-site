@@ -192,3 +192,7 @@ h3 { font-size: 26px; line-height: 1.15; }
 .license-note a { color: var(--clay-text); }
 .pub-row .y.talk-date { flex: 0 0 150px; font-size: 19px; padding-top: 1px; }
 @media (max-width: 640px) { .pub-row .y.talk-date { flex-basis: 100%; } }
+.course-card h3 { margin: 0; font-size: 21px; line-height: 1.25; }
+.course-card .more-link { margin-top: auto; padding-top: 6px; font-size: 14px; }
+.pub-row .y.course-code { font-family: var(--text); font-size: 14px; font-weight: 600; letter-spacing: .04em; padding-top: 3px; }
+.cards.course-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); }
