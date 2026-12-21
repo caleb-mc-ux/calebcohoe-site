@@ -1,0 +1,53 @@
+---
+layout: layouts/base.njk
+permalink: /way-of-life/
+title: Philosophy as a way of life
+kicker: Teaching resources
+heading: Philosophy as a way of life
+lede: "For many ancient and medieval thinkers, philosophy was a guide to the good life, practised through exercises as well as argument. I am gathering the exercises I use in teaching ancient and medieval philosophy here, for other instructors to use and adapt."
+writing:
+  - year: "2021"
+    title: "What is Philosophy as a Way of Life? Why Philosophy as a Way of Life?"
+    meta: "With Stephen R. Grimm. <i>European Journal of Philosophy</i> 29.1"
+  - year: "2021"
+    title: "Reason & the Life to Come: Caleb Cohoe on Spiritual Exercises"
+    url: "https://blog.apaonline.org/2021/10/29/reason-the-life-to-come/"
+    meta: "Interview, <i>Blog of the APA</i>"
+  - year: "2020"
+    title: "What it Takes to Live Philosophically: Or, How to Progress in the Art of Living"
+    meta: "With Stephen R. Grimm. <i>Metaphilosophy</i> 51.2–3"
+  - year: "2020"
+    title: "What Does the Happy Life Require? Augustine on What the Summum Bonum Includes"
+    meta: "<i>Oxford Studies in Medieval Philosophy</i> 8"
+  - year: "Forthcoming"
+    title: "Philosophy as a Way of Life in Early Christianity"
+    meta: "In <i>The Handbook of Philosophy as a Way of Life</i>, ed. Marta Faustino. Oxford University Press"
+  - year: "Forthcoming"
+    title: "Does Augustine Give Up Wisdom for Faith? The Relationship Between Philosophical and Religious Ways of Life"
+    meta: "In <i>Philosophy as a Way of Life: New Research Directions</i>, ed. Matthew Sharpe. Brill"
+---
+<div class="wrap">
+<section class="section">
+  <p class="kicker">Lead Faculty Advisor, 2018–2022</p>
+  <p style="margin:8px 0 0;max-width:780px;font-size:17px">I served as one of the Lead Faculty Advisors for the <a href="{{ site.links.philife }}">Philosophy as a Way of Life Project</a>, sponsored by Notre Dame and the <a href="{{ site.links.mellon }}">Andrew Mellon Foundation</a>, which shows students and the public how the practice of philosophy contributes to human life.</p>
+</section>
+
+<section class="section" id="exercises" aria-labelledby="ex-h">
+  <h2 id="ex-h">Exercises</h2>
+  <p style="margin:14px 0 0;max-width:780px">The exercises will be posted here.</p>
+</section>
+
+<section class="section" aria-labelledby="w-h">
+  <h2 id="w-h">Writing on philosophy as a way of life</h2>
+  <div style="margin-top:20px">
+    {%- for w in writing %}
+    <div class="pub-row"><span class="y{% if w.year | length > 4 %} word{% endif %}">{{ w.year }}</span><div><span class="pub-title">{% if w.url %}<a href="{{ w.url }}">{{ w.title }}</a>{% else %}{{ w.title }}{% endif %}</span><span class="pub-meta">{{ w.meta | safe }}</span></div></div>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="section" aria-labelledby="more-h">
+  <h2 id="more-h">More resources</h2>
+  <p style="margin:14px 0 0;max-width:760px">Readings, course materials and dialogue resources from the Notre Dame project are collected at <a class="more-link" href="{{ site.links.philifeResources }}">PhiLife Commons</a>. I write about ancient and medieval philosophy and how to live on <a class="more-link" href="{{ site.substack.url }}">{{ site.substack.name }}</a>.</p>
+</section>
+</div>

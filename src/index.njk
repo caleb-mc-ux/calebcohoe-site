@@ -1,0 +1,80 @@
+---
+layout: layouts/base.njk
+permalink: /
+home: true
+---
+<div class="wrap">
+
+<section class="section" id="research" aria-labelledby="research-h">
+  <div class="section-head">
+    <h2 id="research-h">Research</h2>
+    <a href="/research/">More on my research and publications</a>
+  </div>
+  <div class="cards">
+    <article class="card">
+      <p class="kicker">Aristotle</p>
+      <h3>The human and the divine</h3>
+      <p>I challenge naturalist readings of Aristotle. Human life resembles that of other living things in many ways, but for Aristotle exercising understanding is a way of becoming immortal and sharing in timeless, ongoing divine activity.</p>
+    </article>
+    <article class="card">
+      <p class="kicker">Augustine</p>
+      <h3>Philosophical and religious ways of life</h3>
+      <p>Augustine keeps eudaimonism and the conviction that true philosophy issues in a way of life, while reworking Stoic and Platonic accounts of virtue in light of his Christian view of reality and of the resurrection.</p>
+    </article>
+    <article class="card">
+      <p class="kicker">Intellectual humility</p>
+      <h3>Viewpoint diversity and scholarly debate</h3>
+      <p>I study what good scholarly debate requires: which views get a hearing in academic philosophy, and what intellectual humility asks of scholars and institutions. Current work surveys what philosophy and bioethics journals publish and cite on contested questions, with philosophy of religion as a test case.</p>
+    </article>
+  </div>
+  <p class="aside-text">I also work on medieval commentary on Aristotle in the Islamic world and the Latin west, especially causation and cognition, and in philosophy of religion on personal identity and survival, divine and human agency, and divine simplicity.</p>
+</section>
+
+<section class="substack" aria-labelledby="substack-h">
+  <div>
+    <p class="kicker">On Substack</p>
+    <h2 id="substack-h">{{ site.substack.name }}</h2>
+    <p class="desc">{{ site.substack.description }}</p>
+  </div>
+  <a class="btn btn-ink" href="{{ site.substack.url }}">Read and subscribe</a>
+</section>
+
+<section class="section" aria-labelledby="pubs-h">
+  <div class="section-head">
+    <h2 id="pubs-h">Selected publications</h2>
+    <p style="margin:0;font-size:15px"><a class="more-link" href="/research/#publications">All publications</a> · <a href="{{ site.links.philpeople }}">PhilPeople</a> · <a href="{{ site.links.orcid }}">ORCID</a></p>
+  </div>
+  <div class="book">
+    <div class="spine" aria-hidden="true"></div>
+    <div>
+      <p class="kicker">Edited volume</p>
+      <p class="book-title">{{ pubs.book.titleHtml | safe }}</p>
+      <span class="pub-meta">{{ pubs.book.publisher }}, {{ pubs.book.year }}. {{ pubs.book.note }}</span>
+    </div>
+  </div>
+  <div style="margin-top:8px">
+    {%- for p in pubs.selected %}
+    <div class="pub-row"><span class="y">{{ p.year }}</span><div><span class="pub-title">{{ p.title }}</span><span class="pub-meta">{{ p.pre }} <i>{{ p.journal }}</i> {{ p.vol }}</span></div></div>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="section split" aria-labelledby="teach-h">
+  <h2 id="teach-h">Teaching</h2>
+  <div>
+    <p style="margin:0;font-size:17px">Introduction to Philosophy, Introduction to Ethics, History of Ancient Philosophy and Philosophy of Religion, with upper-level seminars on Aristotle, on Augustine, and on metaphysics and mysticism.</p>
+    <p style="margin:14px 0 0;font-weight:600;color:var(--clay-text)"><a href="/teaching/">Teaching, syllabi and teaching statement</a> · <a href="/way-of-life/">Philosophy as a way of life</a></p>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="proj-h">
+  <h2 id="proj-h">Projects</h2>
+  <div class="tiles">
+    <a class="tile tile-ink" href="{{ site.links.endoxa }}"><b>endoxa <span lang="grc" style="color:var(--clay);font-size:20px">ἔνδοξα</span></b><span>Events calendar, calls for papers and journal guide for ancient and medieval philosophy.</span></a>
+    <a class="tile tile-clay" href="/ancient-philosophy-resources/front-range-ancient-philosophy-workshop/"><b>Front Range Ancient Philosophy Workshop</b><span>An annual workshop for scholars of ancient philosophy in the Front Range, with past programs.</span></a>
+    <a class="tile tile-paper" href="/way-of-life/"><b>Philosophy as a Way of Life</b><span>Exercises from ancient and medieval philosophy for teaching, shared for other instructors.</span></a>
+    <a class="tile tile-paper" href="/philosophy-of-religion-syllabi-project/"><b>Philosophy of Religion Syllabi Project</b><span>Collecting syllabi from instructors worldwide.</span></a>
+  </div>
+</section>
+
+</div>

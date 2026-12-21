@@ -1,0 +1,91 @@
+---
+layout: layouts/base.njk
+permalink: /research/
+title: Research
+heading: Research
+lede: "I work on ancient Greek and Roman philosophy, medieval philosophy and the philosophy of religion. My research asks how Aristotle understands the relation between the human and the divine, and how Augustine takes up and reshapes the ancient tradition of philosophy as a way of life. A third line of work asks what good scholarly debate requires, studying viewpoint diversity and intellectual humility in academic philosophy. I also write on Plotinus, Aquinas and medieval commentary on Aristotle, and in philosophy of religion on personal identity and survival, divine and human agency, and divine simplicity."
+description: "Caleb Cohoe's research on Aristotle, Augustine, philosophy as a way of life, and viewpoint diversity, with a full list of publications."
+---
+{%- set CV = '<a href="' + site.cvPdf + '">CV (PDF)</a> · <a href="' + site.links.philpeople + '">PhilPeople</a> · <a href="' + site.links.orcid + '">ORCID</a> · <a href="' + site.links.academia + '">Academia.edu</a>' %}
+<div class="wrap">
+
+<section class="section" aria-label="Areas of research">
+  <div class="cards" style="margin-top:0">
+    <article class="card">
+      <p class="kicker">Aristotle</p>
+      <h3>The human and the divine</h3>
+      <p>Against naturalist readings, I argue that for Aristotle exercising understanding is a way of becoming immortal and sharing in timeless, ongoing divine activity. Papers on nous, images in thought, the heavenly movers, and kinds of knowing.</p>
+      <button type="button" class="card-btn" data-show-topic="ar">Show the Aristotle papers</button>
+    </article>
+    <article class="card">
+      <p class="kicker">Augustine</p>
+      <h3>Philosophical and religious ways of life</h3>
+      <p>Augustine keeps eudaimonism and the conviction that true philosophy issues in a way of life, while reworking Stoic and Platonic virtue in light of his Christian view of reality. Papers on happiness, wisdom and faith, and philosophy as a way of life.</p>
+      <button type="button" class="card-btn" data-show-topic="aug">Show the Augustine papers</button>
+    </article>
+    <article class="card">
+      <p class="kicker">Intellectual humility</p>
+      <h3>Viewpoint diversity and scholarly debate</h3>
+      <p>Which views get a hearing in academic philosophy, and what intellectual humility asks of scholars and institutions. Current work surveys what philosophy and bioethics journals publish and cite on contested questions, with philosophy of religion as a test case.</p>
+    </article>
+  </div>
+  <p class="aside-text">{{ CV | safe }}</p>
+</section>
+
+<section class="section" id="publications" aria-labelledby="pubs-h" data-pubs>
+  <h2 id="pubs-h">Publications</h2>
+  <div class="book">
+    <div class="spine" aria-hidden="true"></div>
+    <div>
+      <p class="kicker">Edited volume</p>
+      <p class="book-title">{{ pubs.book.titleHtml | safe }}</p>
+      <span class="pub-meta">{{ pubs.book.publisher }}, {{ pubs.book.year }}. {{ pubs.book.note }}</span>
+    </div>
+  </div>
+
+  <div class="filters" role="group" aria-label="Filter publications by topic">
+    <span class="kicker">Filter by topic</span>
+    {%- for t in pubs.topics %}
+    <button type="button" class="chip" data-topic="{{ t.key }}" aria-pressed="{{ 'true' if t.key == 'all' else 'false' }}">{{ t.label }} <span>{{ t.n }}</span></button>
+    {%- endfor %}
+  </div>
+
+  <div data-block>
+    <h3 class="sub-h">Articles</h3>
+    <div class="pub-list">
+      {%- for g in pubs.groups %}
+      <div class="year-group" data-block>
+        <span class="y">{{ g.year }}</span>
+        <div class="items">
+          {%- for p in g.items %}
+          <div class="pub" data-tags="{{ p.tags | join(' ') }}">
+            <span class="pub-title">{{ p.title }}</span>
+            <span class="pub-meta">{{ p.pre }} <i>{{ p.journal }}</i> {{ p.vol }}</span>
+            <span class="pub-tags">{% for t in p.tags %}{{ pubs.TOPICS[t] }}{% if not loop.last %} · {% endif %}{% endfor %}</span>
+          </div>
+          {%- endfor %}
+        </div>
+      </div>
+      {%- endfor %}
+    </div>
+  </div>
+
+  <div data-block>
+    <h3 class="sub-h">Book chapters</h3>
+    <div class="pub-list">
+      {%- for c in pubs.chapters %}
+      <div class="pub-row" data-tags="{{ c.tags | join(' ') }}">
+        <span class="y word">{{ c.year }}</span>
+        <div>
+          <span class="pub-title">{{ c.title }}</span>
+          <span class="pub-meta">In <i>{{ c.volume }}</i>, {{ c.detail }}</span>
+          <span class="pub-tags">{% for t in c.tags %}{{ pubs.TOPICS[t] }}{% if not loop.last %} · {% endif %}{% endfor %}</span>
+        </div>
+      </div>
+      {%- endfor %}
+    </div>
+  </div>
+  <p class="no-match" hidden>No publications under this topic yet.</p>
+</section>
+
+</div>

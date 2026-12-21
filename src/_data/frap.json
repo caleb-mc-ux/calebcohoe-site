@@ -1,0 +1,286 @@
+{
+ "intro": "The Front Range Ancient Philosophy (FRAP) Workshop is an annual gathering featuring research in progress from faculty and graduate students in the Front Range area who work on ancient Greek and Roman philosophy. It is open to all interested scholars. Scholars on the mailing list also share local talks and events relevant to ancient philosophy. Participating faculty and students come from a number of institutions in the area including the University of Colorado at Boulder, University of Denver, Colorado State University, Colorado College, University of Colorado at Colorado Springs, Community College of Denver, University of Colorado at Denver, Arapahoe Community College, Metropolitan State University of Denver, the University of New Mexico, and the University of Wyoming. Organizers include myself, Mitzi Lee, and Naomi Reshotko. Please contact me if you would like to be added to the group’s mailing list.",
+ "workshops": [
+  {
+   "n": 12,
+   "when": "May 2026",
+   "where": "MSU Denver",
+   "talks": [
+    {
+     "speaker": "David Sackris",
+     "affiliation": "Arapahoe Community College",
+     "title": "Aristotle, John Dewey, and the Enlightenment: Re-examining Foundational Accounts of Moral Judgment"
+    },
+    {
+     "speaker": "Naomi Reshotko",
+     "affiliation": "University of Denver",
+     "title": "Plato’s Argument from the Future and the Failure of Subjectivism: Theaetetus 178c–179c"
+    },
+    {
+     "speaker": "Thomas Tuozzo",
+     "affiliation": "University of Kansas",
+     "title": "Tropes or Particles? A New and Improved Particularist Interpretation of Anaxagorean Physics"
+    },
+    {
+     "speaker": "Anna Marmodoro",
+     "affiliation": "Saint Louis University",
+     "title": "What Is Matter in Aristotle’s Metaphysics?"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "when": "March 2025",
+   "where": "CU Boulder",
+   "talks": [
+    {
+     "speaker": "Sarale Ben Asher",
+     "affiliation": "University of New Mexico",
+     "title": "Plato’s Forms as Empowering Causes"
+    },
+    {
+     "speaker": "Caleb Cohoe",
+     "affiliation": "MSU Denver",
+     "title": "Augustine’s Christian Eudaimonism and the Goal of Human Life: Why Loving God Makes You Happier than Loving Yourself"
+    },
+    {
+     "speaker": "Dominic Bailey",
+     "affiliation": "CU Boulder",
+     "title": "The Argument from Opposites in Plato’s Phaedo"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "when": "April 2024",
+   "where": "CU Boulder",
+   "talks": [
+    {
+     "speaker": "Caleb Cohoe",
+     "affiliation": "MSU Denver",
+     "title": "The Hierarchy of Living and Being in Aristotle"
+    },
+    {
+     "speaker": "Dawn Jacobs",
+     "affiliation": "CU Boulder",
+     "title": "Democritus’ Ethics"
+    },
+    {
+     "speaker": "Dominic Bailey",
+     "affiliation": "CU Boulder",
+     "title": "Naming and Sufficiency"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "when": "May 2023",
+   "where": "MSU Denver",
+   "talks": [
+    {
+     "speaker": "Thomas Bonn",
+     "affiliation": "CU Boulder",
+     "title": "Platonic Causation and the Nature of Platonic Harm"
+    },
+    {
+     "speaker": "Marco Nathan",
+     "affiliation": "University of Denver",
+     "title": "The Tragic Worldview: A Contemporary Philosophical Perspective"
+    },
+    {
+     "speaker": "Alex Priou",
+     "affiliation": "CU Boulder",
+     "title": "Reading Plato’s Republic with Thucydides"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "when": "May 2020",
+   "where": "Virtual",
+   "talks": [
+    {
+     "speaker": "Jackson Colter",
+     "affiliation": "CU Denver",
+     "title": "Moral Evaluation in Stoic Cosmopolitanism"
+    },
+    {
+     "speaker": "Christopher Moore",
+     "affiliation": "Penn State",
+     "title": "Sophrosunē and agency in Plato’s Republic and Charmides"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "when": "May 2018",
+   "where": "MSU Denver",
+   "talks": [
+    {
+     "speaker": "Robert Metcalf",
+     "affiliation": "CU Denver",
+     "title": "Plato’s Thinking on ‘Life-Structuring Practices [epitādeumata]"
+    },
+    {
+     "speaker": "Gagan Sapkota",
+     "affiliation": "CU Boulder",
+     "title": "Plato’s Distinction between Voluntary and Premeditated Action in Laws IX"
+    },
+    {
+     "speaker": "Sonja Tanner",
+     "affiliation": "CU Colorado Springs",
+     "title": "The Comic Form of Plato’s Lachēs"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "when": "May 2017",
+   "where": "MSU Denver",
+   "talks": [
+    {
+     "speaker": "Robert S. Colter",
+     "affiliation": "University of Wyoming",
+     "title": "Self and Nature in Stoicism"
+    },
+    {
+     "speaker": "Vijay Mascarenhas",
+     "affiliation": "MSU Denver",
+     "title": "A Limited Defense of Aristotle’s Nicomachean Ethics 1.2.1094a18-22"
+    },
+    {
+     "speaker": "David Ebrey",
+     "affiliation": "Institute for Research in the Humanities at University of Wisconsin Madison, Solmsen Fellow",
+     "title": "Plato’s Unfolding Account of Forms in the Phaedo"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "when": "April 2016",
+   "where": "University of Denver",
+   "talks": [
+    {
+     "speaker": "Sarah Pessin",
+     "affiliation": "University of Denver",
+     "title": "Neoplatonism: Things to Know"
+    },
+    {
+     "speaker": "Robert Pasnau",
+     "affiliation": "CU Boulder",
+     "title": "Aristotle’s Sometimes-Relational Theory of Perception"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "when": "May 2015",
+   "where": "University of Colorado at Boulder",
+   "talks": [
+    {
+     "speaker": "Tyler Huismann",
+     "affiliation": "CU Boulder",
+     "title": "Aristotle on Accidental Causation"
+    },
+    {
+     "speaker": "Sergio Gallegos",
+     "affiliation": "MSU Denver",
+     "title": "Vulnerability, Misology and Virtue in Plato’s Phaedo"
+    },
+    {
+     "speaker": "Naomi Reshotko",
+     "affiliation": "DU",
+     "title": "Between Knowledge and Ignorance: Belief and True Belief in Symposium 202-212"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "when": "May 2014",
+   "where": "University of Colorado at Boulder",
+   "talks": [
+    {
+     "speaker": "Robert Metcalf",
+     "affiliation": "CU Denver",
+     "title": "The Situation of Epistemology in Plato’s Theaetetus"
+    },
+    {
+     "speaker": "Dominic Bailey",
+     "affiliation": "CU Boulder",
+     "title": "Stoicism and the Continuum”"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "when": "May 2013",
+   "where": "University of Colorado at Denver",
+   "talks": [
+    {
+     "speaker": "Naomi Reshotko",
+     "affiliation": "DU",
+     "title": "Recollection and Reference in Plato’s Meno and Phaedo"
+    },
+    {
+     "speaker": "Sonja Tanner",
+     "affiliation": "CU Colorado Springs",
+     "title": "Tumbling Back Down to Earth: Laughter, Limitation, and Self-Knowledge in Plato’s Charmides"
+    },
+    {
+     "speaker": "Shane Ewegen",
+     "affiliation": "Stonehill College, Massachusetts",
+     "title": "Cloaks in the Morning Light: Concealment and Virtue in Plato’s Protagoras"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "when": "March 2012",
+   "where": "University of Denver",
+   "talks": [
+    {
+     "speaker": "Caleb Cohoe",
+     "affiliation": "MSU Denver",
+     "title": "Aristotle on the Truth of Perception and Understanding"
+    },
+    {
+     "speaker": "Mitzi Lee",
+     "affiliation": "CU Boulder",
+     "title": "Two Kinds of Justice: Aristotle’s Critique of Plato"
+    }
+   ]
+  }
+ ],
+ "photos": [
+  {
+   "file": "IMG_2405.jpg",
+   "src": "2025/04/IMG_2405-scaled.jpg",
+   "caption": "Sarale Ben-Asher (UNM) explaining Plato’s Forms (March 2025)"
+  },
+  {
+   "file": "IMG_2411.jpg",
+   "src": "2025/04/IMG_2411-scaled.jpg",
+   "caption": "Caleb Cohoe (MSU Denver) articulating Augustine’s views on happiness (March 2025)"
+  },
+  {
+   "file": "IMG_8048.jpg",
+   "src": "2025/02/IMG_8048-scaled.jpg",
+   "caption": "Thomas Bonn explains Platonic harm (May 2023, MSU Denver)"
+  },
+  {
+   "file": "IMG_2367.jpg",
+   "src": "2018/05/IMG_2367.jpg",
+   "caption": "Sonja Tanner (CU Colorado Springs) speaking on the comic form of Plato’s Lachēs (May 2018)"
+  },
+  {
+   "file": "IMG_2361.jpg",
+   "src": "2018/05/IMG_2361.jpg",
+   "caption": "Gagan Sapkota (CU Boulder) discussing the distinction between voluntary and premeditated wrongdoing in Plato’s Laws IX (May 2018)"
+  },
+  {
+   "file": "IMG_2359.jpg",
+   "src": "2018/05/IMG_2359.jpg",
+   "caption": "Robert Metcalf (CU Denver) addressing the workshop on Plato’s views on life-structuring practices (epitādeumata) (May 2018)"
+  }
+ ]
+}

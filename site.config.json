@@ -1,0 +1,27 @@
+{
+  "title": "Caleb Cohoe",
+  "url": "https://calebcohoe.com",
+  "description": "Caleb Cohoe, Professor of Philosophy at Metropolitan State University of Denver: ancient and medieval philosophy, philosophy of religion, and philosophy as a way of life.",
+  "role": "Professor of Philosophy · MSU Denver",
+  "email": { "user": "calebcohoe", "domain": "gmail.com" },
+  "cvPdf": "/wp-content/uploads/2024/12/COHOE-CV-DEC24-public.pdf",
+  "cvDate": "December 2024",
+  "substack": {
+    "name": "Real Nous",
+    "url": "https://realnous.substack.com/",
+    "description": "Exploring what Greco-Roman and medieval philosophy show us about how to live and how to understand reality."
+  },
+  "links": {
+    "endoxa": "https://endoxa.blog/",
+    "philpeople": "https://philpeople.org/profiles/caleb-cohoe",
+    "orcid": "https://orcid.org/0000-0002-8063-2950",
+    "academia": "https://msudenver.academia.edu/CalebCohoe",
+    "msuDenver": "https://www.msudenver.edu/",
+    "philosophyDept": "https://www.msudenver.edu/philosophy/",
+    "princetonClassical": "https://philosophy.princeton.edu/graduate/special-programs",
+    "philife": "https://philife.nd.edu/",
+    "philifeResources": "https://philife.nd.edu/resources/",
+    "apaInterview": "https://blog.apaonline.org/2021/10/29/reason-the-life-to-come/",
+    "mellon": "https://mellon.org/"
+  }
+}

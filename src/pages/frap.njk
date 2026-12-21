@@ -1,0 +1,41 @@
+---
+layout: layouts/base.njk
+permalink: /ancient-philosophy-resources/front-range-ancient-philosophy-workshop/
+title: Front Range Ancient Philosophy Workshop
+kicker: Workshop
+heading: Front Range Ancient Philosophy Workshop
+lede: "An annual workshop for faculty and graduate students in the Front Range who work on ancient Greek and Roman philosophy."
+---
+<div class="wrap">
+<section class="section">
+  <div class="prose">
+    <p>The Front Range Ancient Philosophy (FRAP) Workshop is an annual gathering featuring research in progress from faculty and graduate students in the Front Range area who work on ancient Greek and Roman philosophy. It is open to all interested scholars. Scholars on the mailing list also share local talks and events relevant to ancient philosophy. Participating faculty and students come from a number of institutions in the area, including the University of Colorado at Boulder, the University of Denver, Colorado State University, Colorado College, the University of Colorado at Colorado Springs, Community College of Denver, the University of Colorado at Denver, Arapahoe Community College, Metropolitan State University of Denver, the University of New Mexico, and the University of Wyoming.</p>
+    <p>Organizers include myself, Mitzi Lee, and Naomi Reshotko. Please {% email "contact me", "Front Range Ancient Philosophy Workshop" %} if you would like to be added to the group’s mailing list. Ancient philosophy events across the region and beyond are listed on the <a href="https://endoxa.blog/calendar/">endoxa calendar</a>.</p>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="past-h">
+  <h2 id="past-h">Past workshops</h2>
+  <div class="workshops">
+    {%- for w in frap.workshops %}
+    <div class="workshop">
+      <h3>{{ w.n }}{% if w.n == 1 %}st{% elif w.n == 2 %}nd{% elif w.n == 3 %}rd{% else %}th{% endif %} workshop · {{ w.when }}, {{ w.where }}</h3>
+      <ul>
+        {%- for t in w.talks %}
+        <li>{{ t.speaker }} <span class="aff">({{ t.affiliation }})</span>, “{{ t.title }}”</li>
+        {%- endfor %}
+      </ul>
+    </div>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="section" aria-labelledby="photos-h">
+  <h2 id="photos-h">Photos</h2>
+  <div class="photos">
+    {%- for p in frap.photos %}
+    <figure><img src="/assets/img/frap/{{ p.file }}" alt="" loading="lazy" width="640" height="480"><figcaption>{{ p.caption }}</figcaption></figure>
+    {%- endfor %}
+  </div>
+</section>
+</div>
