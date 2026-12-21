@@ -190,3 +190,5 @@ h3 { font-size: 26px; line-height: 1.15; }
 .dl a:hover { background: var(--ink); border-color: var(--ink); color: #fff; }
 .license-note { margin: 24px 0 0; max-width: 780px; font-size: 14px; color: var(--muted); }
 .license-note a { color: var(--clay-text); }
+.pub-row .y.talk-date { flex: 0 0 150px; font-size: 19px; padding-top: 1px; }
+@media (max-width: 640px) { .pub-row .y.talk-date { flex-basis: 100%; } }

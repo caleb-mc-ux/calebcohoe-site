@@ -3,10 +3,44 @@ layout: layouts/base.njk
 permalink: /cv/
 title: CV and talks
 heading: CV and talks
-talks:
-  - title: "Using the History of Philosophy in Contemporary Debates"
+upcoming:
+  - title: "Comments on Robert Roreitner, <i>Aristotle on the Nature and Causes of Perception</i>"
+    venue: "Book symposium, Central Division Meeting, American Philosophical Association, Denver"
+    date: "February 2027"
+  - title: "Comments on Lianghua Zhou (Texas A&M University), “Is Aristotle an Endurantist about Processes?”"
+    venue: "Symposium, Pacific Division Meeting, American Philosophical Association, Portland"
+    date: "March 2027"
+  - title: "“Why Only Thinkers Are Happy: Aristotle on Perception, Nous, and the Goodness of Activity”"
+    venue: "Discontinuity and Integration: Rationality in Aristotle’s Human Psychology, Universität Tübingen"
+    date: "April 2027"
+  - title: "“Which Views Does Your Discipline Acknowledge as Underrepresented? Using the 2020 PhilPapers Survey to See Which Defensible Philosophical Views Are Not Being Published”"
+    venue: "Inquiry + Innovation Showcase, Heterodox Academy Annual Conference, Boston"
+    date: "April 2027"
+  - title: "Panel on intellectual freedom in the classroom (organizer)"
+    venue: "MSU Denver, with Heterodox Academy and the Denver Project for Humanistic Inquiry"
+    date: "Spring 2027"
+recent:
+  - title: "Comments on Mike Arsenault, “What is De Anima III 3 about? Thought.”"
+    venue: "December Colloquium, Princeton Program in Classical Philosophy"
+    date: "December 2026"
+  - title: "“End-Focused Holism and Temporal Neutrality”"
+    venue: "Society of Christian Philosophers Midwest Regional Meeting, Baylor University"
+    date: "October 2026"
+  - title: "“All You Need Is Love: Does Augustine Have a Role for the Moral Virtues?”"
+    venue: "Voluntarism Workshop, University of Colorado Boulder"
+    date: "August 2026"
+  - title: "“Do the Non-Visual Senses Have Perfect Activities? Aristotle on the Ontological Structure of Sensation”"
+    venue: "Ancient and Contemporary Philosophy of Processes Workshop, Texas A&M University"
+    date: "March 2026"
+  - title: "“Augustine’s Christian Eudaimonism and the Goal of Human Life”"
+    venue: "Front Range Ancient Philosophy Workshop, University of Colorado Boulder"
+    date: "March 2025"
+  - title: "“Using the History of Philosophy in Contemporary Debates”"
     venue: "Central Division Meeting, American Philosophical Association"
     date: "February 2025"
+  - title: "“Augustine’s Christian Eudaimonism and the Goal of Human Life”"
+    venue: "Medieval Philosophy UK Network, Warburg Institute, London"
+    date: "January 2025"
 ---
 <div class="wrap">
 <section class="section prose">
@@ -16,12 +50,20 @@ talks:
   </p>
   <p class="cite">CV last updated {{ site.cvDate }}. Article DOIs are on my <a href="{{ site.links.orcid }}">ORCID profile</a>.</p>
 
-  <h2>Talks</h2>
-  <div>
-    {%- for t in talks %}
-    <div class="pub-row"><div><span class="pub-title">“{{ t.title }}”</span><span class="pub-meta">{{ t.venue }}, {{ t.date }}</span></div></div>
+  <h2>Upcoming talks and comments</h2>
+  <div class="talk-list">
+    {%- for t in upcoming %}
+    <div class="pub-row"><span class="y talk-date">{{ t.date }}</span><div><span class="pub-title">{{ t.title | safe }}</span><span class="pub-meta">{{ t.venue }}</span></div></div>
     {%- endfor %}
   </div>
+
+  <h2>Recent talks and comments</h2>
+  <div class="talk-list">
+    {%- for t in recent %}
+    <div class="pub-row"><span class="y talk-date">{{ t.date }}</span><div><span class="pub-title">{{ t.title | safe }}</span><span class="pub-meta">{{ t.venue }}</span></div></div>
+    {%- endfor %}
+  </div>
+  <p class="cite">Earlier talks are listed in the CV.</p>
 
   <h2 id="contact">Contact</h2>
   <p>{% email %}<br>Department of Philosophy, Metropolitan State University of Denver</p>
