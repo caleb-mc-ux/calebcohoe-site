@@ -1,0 +1,31 @@
+---
+# Old ccohoe.com addresses that now live elsewhere. GitHub Pages has no server
+# redirects, so each gets a small page that forwards at once (search engines
+# treat an immediate refresh plus a canonical link as a permanent move).
+pagination:
+  data: redirects
+  size: 1
+  alias: r
+permalink: "{{ r.from }}"
+eleventyExcludeFromCollections: true
+redirects:
+  - { from: "/about/", to: "/" }
+  - { from: "/publications/", to: "/research/#publications" }
+  - { from: "/publications/papers/", to: "/research/#publications" }
+  - { from: "/ancient-philosophy-resources/", to: "https://endoxa.blog/" }
+  - { from: "/ancient-philosophy-resources/events-calendar/", to: "https://endoxa.blog/calendar/" }
+  - { from: "/ancient-philosophy-resources/ancient-philosophy-journals/", to: "https://endoxa.blog/journals/" }
+---
+{%- set ext = r.to.startsWith("http") %}
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Moved</title>
+<link rel="canonical" href="{{ r.to if ext else site.url + r.to }}">
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url={{ r.to }}">
+<script>location.replace({{ (r.to if ext else site.base + r.to) | dump | safe }}{% if not ext and not ("#" in r.to) %} + location.hash{% endif %})</script>
+</head>
+<body><p>This page has moved to <a href="{{ r.to }}">{{ r.to if ext else site.url + r.to }}</a>.</p></body>
+</html>

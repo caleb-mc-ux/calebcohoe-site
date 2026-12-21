@@ -1,0 +1,29 @@
+---
+layout: layouts/base.njk
+permalink: /cv/
+title: CV and talks
+heading: CV and talks
+talks:
+  - title: "Using the History of Philosophy in Contemporary Debates"
+    venue: "Central Division Meeting, American Philosophical Association"
+    date: "February 2025"
+---
+<div class="wrap">
+<section class="section prose">
+  <p class="actions" style="margin:0 0 24px">
+    <a class="btn btn-clay" href="{{ site.cvPdf }}">Curriculum vitae (PDF)</a>
+    <a class="btn btn-ink" href="{{ site.links.philpeople }}">PhilPeople profile</a>
+  </p>
+  <p class="cite">CV last updated {{ site.cvDate }}. Article DOIs are on my <a href="{{ site.links.orcid }}">ORCID profile</a>.</p>
+
+  <h2>Talks</h2>
+  <div>
+    {%- for t in talks %}
+    <div class="pub-row"><div><span class="pub-title">“{{ t.title }}”</span><span class="pub-meta">{{ t.venue }}, {{ t.date }}</span></div></div>
+    {%- endfor %}
+  </div>
+
+  <h2 id="contact">Contact</h2>
+  <p>{% email %}<br>Department of Philosophy, Metropolitan State University of Denver</p>
+</section>
+</div>
